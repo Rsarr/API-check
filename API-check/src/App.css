@@ -1,0 +1,21 @@
+.App {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #f5f6fa;
+}
+
+.user-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.user-card {
+  list-style: none;
+  background: #fff;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
